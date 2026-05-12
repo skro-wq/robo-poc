@@ -113,3 +113,4 @@ Set `NEXT_PUBLIC_API_URL` to your Railway backend URL.
 - [ ] Fork a preset → edit params → save → appears in "Mine" filter
 - [ ] Send chat message → response streams token by token
 - [ ] Settings page shows active provider; switch via env var
+# robo-poc
